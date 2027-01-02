@@ -1,0 +1,6 @@
+python-dotenv could not parse statement starting at line 4
+HTTP Request: GET https://e42c3f92-4db0-478d-ba40-053f2fd7affc.australia-southeast1-0.gcp.cloud.qdrant.io:6333 "HTTP/1.1 200 OK"
+HTTP Request: GET https://e42c3f92-4db0-478d-ba40-053f2fd7affc.australia-southeast1-0.gcp.cloud.qdrant.io:6333/collections/mm-rag-documents/exists "HTTP/1.1 200 OK"
+python-dotenv could not parse statement starting at line 4
+python-dotenv could not parse statement starting at line 4
+HTTP Request: GET https://e42c3f92-4db0-478d-ba40-053f2fd7affc.australia-southeast1-0.gcp.cloud.qdrant.io:6333/collections/mm-rag-documents/exists "HTTP/1.1 200 OK"
